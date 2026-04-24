@@ -1,0 +1,14 @@
+C:\Users\pb00003761\Projetos\BibliotecaEmprestimos\BibliotecaEmprestimos\bin\Debug\net10.0\BibliotecaEmprestimos.exe
+C:\Users\pb00003761\Projetos\BibliotecaEmprestimos\BibliotecaEmprestimos\bin\Debug\net10.0\BibliotecaEmprestimos.deps.json
+C:\Users\pb00003761\Projetos\BibliotecaEmprestimos\BibliotecaEmprestimos\bin\Debug\net10.0\BibliotecaEmprestimos.runtimeconfig.json
+C:\Users\pb00003761\Projetos\BibliotecaEmprestimos\BibliotecaEmprestimos\bin\Debug\net10.0\BibliotecaEmprestimos.dll
+C:\Users\pb00003761\Projetos\BibliotecaEmprestimos\BibliotecaEmprestimos\bin\Debug\net10.0\BibliotecaEmprestimos.pdb
+C:\Users\pb00003761\Projetos\BibliotecaEmprestimos\BibliotecaEmprestimos\obj\Debug\net10.0\BibliotecaEmprestimos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pb00003761\Projetos\BibliotecaEmprestimos\BibliotecaEmprestimos\obj\Debug\net10.0\BibliotecaEmprestimos.AssemblyInfoInputs.cache
+C:\Users\pb00003761\Projetos\BibliotecaEmprestimos\BibliotecaEmprestimos\obj\Debug\net10.0\BibliotecaEmprestimos.AssemblyInfo.cs
+C:\Users\pb00003761\Projetos\BibliotecaEmprestimos\BibliotecaEmprestimos\obj\Debug\net10.0\BibliotecaEmprestimos.csproj.CoreCompileInputs.cache
+C:\Users\pb00003761\Projetos\BibliotecaEmprestimos\BibliotecaEmprestimos\obj\Debug\net10.0\BibliotecaEmprestimos.dll
+C:\Users\pb00003761\Projetos\BibliotecaEmprestimos\BibliotecaEmprestimos\obj\Debug\net10.0\refint\BibliotecaEmprestimos.dll
+C:\Users\pb00003761\Projetos\BibliotecaEmprestimos\BibliotecaEmprestimos\obj\Debug\net10.0\BibliotecaEmprestimos.pdb
+C:\Users\pb00003761\Projetos\BibliotecaEmprestimos\BibliotecaEmprestimos\obj\Debug\net10.0\BibliotecaEmprestimos.genruntimeconfig.cache
+C:\Users\pb00003761\Projetos\BibliotecaEmprestimos\BibliotecaEmprestimos\obj\Debug\net10.0\ref\BibliotecaEmprestimos.dll
